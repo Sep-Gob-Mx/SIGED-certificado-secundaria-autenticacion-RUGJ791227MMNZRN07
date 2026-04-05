@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-RUGJ791227MMNZRN07
+RUGJ791227MMNZRN07
